@@ -57,12 +57,7 @@ npm install
 3. Create a `.env.local` file in the root directory with the following configuration:
 
 ```env
-NEXT_PUBLIC_FIREBASE_API_KEY=AIzaSyCWB20ach9OCbtgB6Q-PrJNBbvHTuNnr9o
-NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=e-learning-platform-d08a3.firebaseapp.com
-NEXT_PUBLIC_FIREBASE_PROJECT_ID=e-learning-platform-d08a3
-NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=e-learning-platform-d08a3.firebasestorage.app
-NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=1077815095553
-NEXT_PUBLIC_FIREBASE_APP_ID=1:1077815095553:web:c3d32fd03ad74e8faf2b00
+ 
 ```
 
 ## Test Credentials
